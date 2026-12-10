@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+src/ram_monitor_config.json
+src/ram_alerts.log
+src/ram_alerts.log.old
